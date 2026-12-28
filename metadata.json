@@ -1,0 +1,6 @@
+{
+  "name": "Strata POPs — Mineral Field Sculpture",
+  "description": "Interactive GPU-accelerated 3D generative point-cloud sculpture with TouchDesigner-style GLSL field deformation, ZIG SIM virtual controller, and post-processing bloom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
